@@ -6,7 +6,7 @@ from sklearn.preprocessing import StandardScaler
 
 
 
-diabetes_data=pd.read_csv('datasets\diabetes_clean_data.csv')
+diabetes_data=pd.read_csv('data\diabetes_clean_data.csv')
 data = pd.DataFrame(diabetes_data)
 print(data.head())
 
